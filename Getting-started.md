@@ -4,21 +4,21 @@
 * Web server (support for apache is pre-supplied, for nginx a custom setup is needed)
 
 # Getting started
-<br>
+<br />
 ## Creating your first route:
 Go to the ```public/index.php``` file. Then above this line of code "```Route::run```" add your first route with the following code:
 ```php
 Route::get('/home', function () {echo 'Hello World!'});
 ```
 If you navigate to the ```/home``` URL in your browser you will see a nice welcom message: "Hello World!".
-<br>
+<br />
 Routes may also call a method inside a class. Here is an example:
 ```php
 Route::get('/home', [App\Controllers\TestController::class, 'index']);
 ```
 In this case the ```index()``` method on the ```TestController``` class will be called. Check out the [Controller]() part of getting started for more info.
 
-<br>
+<br />
 
 ## Creating your first route:
 
