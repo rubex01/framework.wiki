@@ -4,6 +4,9 @@
 * Web server (support for apache is pre-supplied, for nginx a custom setup is needed)
 
 # Getting started
+
+***
+
 ## Creating your first route:
 Go to the ```public/index.php``` file. Then above this line of code "```Route::run```" add your first route with the following code:
 ```php
@@ -35,3 +38,6 @@ By default CSRF protection is enabled for all methods that post data. To disable
 ```php
 Route::get('/home', [App\Controllers\TestController::class, 'index'])->disableCSRF();
 ```
+***
+
+***
