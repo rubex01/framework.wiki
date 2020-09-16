@@ -4,15 +4,25 @@
 * Web server (support for apache is pre-supplied, for nginx a custom setup is needed)
 
 # Getting started
+<br>
 ## Creating your first route:
-Routes are created in the ```index.php``` that is located in the ```public``` folder of the project. To create a new route use the following code:
-```php
-Route::get('/home', [App\Controllers\TestController::class, 'index']);
-```
-### Or
+Go to the ```public/index.php``` file. Then above this line of code "```Route::run```" add your first route with the following code:
 ```php
 Route::get('/home', function () {echo 'Hello World!'});
 ```
+If you navigate to the ```/home``` URL in your browser you will see a nice welcom message: "Hello World!".
+<br>
+Routes may also call a method inside a class. Here is an example:
+```php
+Route::get('/home', [App\Controllers\TestController::class, 'index']);
+```
+In this case the ```index()``` method on the ```TestController``` class will be called. Check out the [Controller]() part of getting started for more info.
+
+<br>
+
+## Creating your first route:
+
+
 When going to the /home url the index method of the TestController or the given function will be called. Ofcourse HTTP supports multiple methods so we have the possibility to change the ::get method to the following: post, put, patch, delete, options.
 
 If we want to add middleware to the route we can do that by chaining a method after it like so: 
