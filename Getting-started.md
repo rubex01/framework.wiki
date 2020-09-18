@@ -34,12 +34,49 @@ return Pages::view('default', 'example', ['title' => 'This is an example page'])
 
 ### The components folder
 The component folder is meant for holding small HTML components that wont or wont often change. Think of a contact form, navigation bar or a Login form. These items are standalone HTML Components that are meant to be included in pages or layouts.
+**A simple head component that holds the default assets of every page:**
+```HTML
+<title><?php echo $data['title']; ?></title>
+<link rel="stylesheet" href="/assets/css/app.css">
+```
 
 ### The pages folder
 The pages folder is meant for holding pages. If we want to have a login page we would create a new file in the Pages folder and add a login form component from the components folder. We can also use specified data here, if we want to display a username for example we can give it to the page with the controller.
+**A simple default layout that includes the page and a component for including the assets:**
+```PHP
+<html>
+
+<head>
+    <?php include __DIR__ . '/../Components/head.component.php'; ?>
+</head>
+
+<body>
+
+    <?php include_once $page; ?>
+
+</body>
+
+</html>
+```
 
 ### The layout folder
 The layout folder is meant for holding default layouts for pages. We can use a layout for the pages that display a product of the webshop. The layout of the page will be the same in a lot of cases.
+**A simple page that holds some custom variables and that is used by the default layout:**
+```PHP
+<div class="container">
+    <div class="block">
+        <div class="block-subtitle">
+            <h4 class="block-subtitle-text"><?php echo htmlspecialchars($data['subheader']); ?></h4>
+        </div>
+        <div class="block-title">
+            <h1 class="block-title-text"><?php echo $data['header']; ?></h1>
+        </div>
+        <div class="block-action">
+            <a href="/test" type="button" role="button" class="block-action-button">See the documentation</a>
+        </div>
+    </div>
+</div>
+```
 
 **Click [here]() for more info on Views**
 
