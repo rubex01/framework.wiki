@@ -30,13 +30,22 @@ Let's navigate to the `Views` folder. Here you will see 3 folders: `Components`,
 Then in the Controller method or in the route function we can display our new view with the following line of code:
 ```php
 return Pages::view('default', 'example', ['title' => 'This is an example page']);
-```
+````
+
+### The components folder
+The component folder is meant for holding small HTML components that wont or wont often change. Think of a contact form, navigation bar or a Login form. These items are standalone HTML Components that are meant to be included in pages or layouts.
+
+### The pages folder
+The pages folder is meant for holding pages. If we want to have a login page we would create a new file in the Pages folder and add a login form component from the components folder. We can also use specified data here, if we want to display a username for example we can give it to the page with the controller.
+
+### The layout folder
+The layout folder is meant for holding default layouts for pages. We can use a layout for the pages that display a product of the webshop. The layout of the page will be the same in a lot of cases.
 
 **Click [here]() for more info on Views**
 
 ***
 
-#
+## 
 
 
 
