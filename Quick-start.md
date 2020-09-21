@@ -113,3 +113,40 @@ The register functionality is not included by default and you will need to creat
 
 **Click [here]() for more info on Authentication**
 
+## Validating input
+There is build in validation input (even for files). To use this we need to set our first parameter of a method to this: `Request $request`. Lets check out a code example:
+
+```php
+$validation = new Validation(
+    $request->body, // Contains all the posted data (from a form for example)
+    [
+        // Contains all the fields
+        'avatar' => ['file', 'image', 'size:500000'],
+        'email' => ['required', 'email', 'unique:users'],
+        'password' => ['required', 'string'],
+    ],
+    [
+        // Contains all the custom messages for validation errors
+        'avatar.file' => 'Avatar is not a file',
+        'avatar.image' => 'Avatar doesn't contain a valid image',
+        'avatar.size:500000' => 'Avatar is to large',
+        'email.required' => 'Email is required',
+        'email.email' => 'Please use a valid email address',
+        'email.unique:users' => 'There is already an account with this email address',
+        'password.required' => 'Password is required',
+    ]
+);
+
+// If there are validation errors
+if (count($validation->validationErrors) > 0) {
+    die();
+}
+```
+
+Validation errors can be accessed by `$validation->validationErrors`. This will return an array with all the details about the errors. 
+
+**Click [here]() for more info on Views**
+
+***
+
+
