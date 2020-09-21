@@ -82,9 +82,32 @@ The layout folder is meant for holding default layouts for pages. We can use a l
 
 ***
 
-## 
+## Creating a migration
+Migrations can be found in the `Migrations` folder of the root of the project.
 
+By default there are already 2 migrations containing user tables to manage Authentication within the framework. You can customize and delete these if you want custom authorization.
 
+Migrations are created by using the following command: `php Framework/Commands/Create.php` Then it will ask what type of file you want to generate. Choose `migration` and fill in the name you want to use. 
 
+After opening your newly created migration you can add an SQL script that will create the table and fields within the table.
 
+## Running migrations
+To run migrations we will need to run the following command: `php Framework/Commands/RunMigrations.php`. It will ask you to fill in a method: up or down. Up will create execute the SQL commands in the "up" method of the migration and "down" the down method. 
+
+## Using authentication
+The framework has default auhtentication logic build in. The login and logout endpoints are however not configured. These need to be created by you! Here are some basic functions the Authentication class provides:
+
+```php
+Auth::check() // Will return true or false depending on user login status.
+
+Auth::login(array $user) // Will log the user in if the correct values are given: ['email' => 'email', 'password' => 'password'].
+
+Auth::logout() // Will log the user out, and remove the session from database.
+
+Auth::logoutOtherDevices(string $password) // Will logout all other sessions except current one (password needed).
+```
+
+The register functionality is not included by default and you will need to create this yourself. In the framework the passwords are saved in BCRYPT so hold that in mind.
+
+**Click [here]() for more info on Authentication**
 
