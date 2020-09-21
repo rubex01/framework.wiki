@@ -1,6 +1,7 @@
 # Requirements
 * PHP 7.3 or newer
-* Database server (By default there is a MySQL database connection setup in ```Framework/Database/MySQL.php``` but this can be customized)
+* get_browser PHP extension enabled
+* Database (By default there is a MySQL database connection setup in ```Framework/Database/MySQL.php``` but this can be customized)
 * Web server (support for apache is pre-supplied, for nginx a custom setup is needed)
 
 # Getting started
