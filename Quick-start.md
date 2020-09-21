@@ -94,6 +94,8 @@ After opening your newly created migration you can add an SQL script that will c
 ## Running migrations
 To run migrations we will need to run the following command: `php Framework/Commands/RunMigrations.php`. It will ask you to fill in a method: up or down. Up will create execute the SQL commands in the "up" method of the migration and "down" the down method. 
 
+***
+
 ## Using authentication
 The framework has default auhtentication logic build in. The login and logout endpoints are however not configured. These need to be created by you! Here are some basic functions the Authentication class provides:
 
