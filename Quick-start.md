@@ -8,6 +8,10 @@
 
 ***
 
+If you start the project for the first time you will need to generate a ENV file. Do this by typing the following command in your terminal: `php Framework/Commands/Start.php`
+
+***
+
 ## Creating your first route:
 Go to the `public/index.php` file. Then above this line of code "`Route::run`" add your first route with the following code:
 ```php
