@@ -99,6 +99,8 @@ After opening your newly created migration you can add an SQL script that will c
 ## Running migrations
 To run migrations we will need to run the following command: `php Framework/Commands/RunMigrations.php`. It will ask you to fill in a method: up or down. Up will create execute the SQL commands in the "up" method of the migration and "down" the down method. 
 
+**Click [here]() for more info on Migrations**
+
 ***
 
 ## Using authentication
@@ -117,6 +119,8 @@ Auth::logoutOtherDevices(string $password) // Will logout all other sessions exc
 The register functionality is not included by default and you will need to create this yourself. In the framework the passwords are saved in BCRYPT so hold that in mind.
 
 **Click [here]() for more info on Authentication**
+
+***
 
 ## Validating input
 There is build in validation input (even for files). To use this we need to set our first parameter of a method to this: `Request $request`. Lets check out a code example:
@@ -150,7 +154,7 @@ if (count($validation->validationErrors) > 0) {
 
 Validation errors can be accessed by `$validation->validationErrors`. This will return an array with all the details about the errors. 
 
-**Click [here]() for more info on Views**
+**Click [here]() for more info on Validation**
 
 ***
 
@@ -187,7 +191,7 @@ Now only people with the roles displayed in the array under the action `ADMIN_PA
 
 Note that this is only supposed to be used for simple role checking. More complex checking might still require middleware.
 
-**Click [here]() for more info on Views**
+**Click [here]() for more info on Roles**
 
 ***
 
