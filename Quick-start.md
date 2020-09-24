@@ -17,7 +17,7 @@ Go to the `public/index.php` file. Then above this line of code "`Route::run`" a
 ```php
 Route::get('/home', function () {echo 'Hello World!'});
 ```
-If you navigate to the `/home` URL in your browser you will see a nice welcom message: "Hello World!".
+If you navigate to the `/home` URL in your browser you will see a nice welcome message: "Hello World!".
 
 Routes may also call a method inside a class. Here is an example:
 ```php
