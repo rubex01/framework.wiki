@@ -187,3 +187,7 @@ Now only people with the roles displayed in the array under the action `ADMIN_PA
 
 Note that this is only supposed to be used for simple role checking. More complex checking might still require middleware.
 
+**Click [here]() for more info on Views**
+
+***
+
