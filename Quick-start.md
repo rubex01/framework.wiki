@@ -154,4 +154,36 @@ Validation errors can be accessed by `$validation->validationErrors`. This will 
 
 ***
 
+## Using roles
+As you might know there is a default migration with the users table included. This table contains a column named role but by default the role logic is not enabled. To generate a role file type the following command in your terminal: ` php Framework/Commands/Roles.php`. This command will create a Roles.json file in the root of your project. It will look like the following:
+
+```json
+{
+    "roles": [
+        "super_admin",
+        "admin",
+        "user"
+    ],
+    "actions": {
+        "ADMIN_PANEL": [
+            0,
+            1
+        ],
+        "BLOCK_USER": [
+            0,
+            1,
+            2
+        ]
+    }
+}
+```
+The role column in your database will need to include a role that is also given in the roles array in the JSON object. This means both "super_admin" and "admin" can execute the `ADMIN_PANEL` action. These actions can be applied to individual routes, check out the following code:
+
+```php
+Route::get('/', [App\Controllers\PagesController::class, 'adminPanel'])->action('ADMIN_PANEL');
+```
+
+Now only people with the roles displayed in the array under the action `ADMIN_PANEL` will be able to access this route. 
+
+Note that this is only supposed to be used for simple role checking. More complex checking might still require middleware.
 
