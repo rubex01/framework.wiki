@@ -195,3 +195,22 @@ Note that this is only supposed to be used for simple role checking. More comple
 
 ***
 
+## Using the Storage controller
+Managing files is very easy. Once you upload a file and submit the form you can upload the file to your specified location with the following code:
+
+```php
+public function upload(Request $request)
+{
+    $upload = Storage::upload($request->input('avatar'), true, 'profile/avatars/', false);
+}
+```
+
+This will return an array with information about the file you just uploaded to the storage. You can also delete a file really easy by using the following code:
+
+```php
+$delete = Storage::delete(__DIR__.'/Storage/App/image.png');
+```
+
+**Click [here]() for more info on Storage**
+
+***
