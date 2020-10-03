@@ -8,7 +8,7 @@
 
 ***
 
-If you start the project for the first time you will need to generate an ENV file. Do this by typing the following command in your terminal: `php Framework/Commands/Start.php`
+If you start the project for the first time you will need to generate an ENV file. Do this by typing the following command in your terminal: `php Framework/Commands/Run.php`, it will see you are there for the first time and ask if you want the framework to make everything working.
 
 ***
 
@@ -94,12 +94,12 @@ Migrations can be found in the `Migrations` folder of the root of the project.
 
 By default there are already 2 migrations containing user tables to manage Authentication within the framework. You can customize and delete these if you want a custom authentication or don't need it. _If you delete these you will need to change the authentication variable in `App/Config.php` to false_
 
-Migrations are created with the following command: `php Framework/Commands/Create.php` Then it will ask what type of file you want to generate. Choose `migration` and fill in the name you want to use. 
+Migrations are created with the following command: `php Framework/Commands/Run.php` and choose `Create` Then it will ask what type of file you want to generate. Choose `migration` and fill in the name you want to use. 
 
 After opening your newly created migration you can add an SQL script that will create and drop the table and fields within the table.
 
 ## Running migrations
-To run migrations we will need to run the following command: `php Framework/Commands/RunMigrations.php`. It will ask you to fill in a method: up or down. Up will execute the SQL commands in the "up" method of the migration and "down" the down method. 
+To run migrations we will need to run the following command: `php Framework/Commands/Run.php` and choose `RunMigrations`. It will ask you to fill in a method: up or down. Up will execute the SQL commands in the "up" method of the migration and "down" the down method. 
 
 **Click [here](https://framework-rubex.readthedocs.io/en/latest/) for more info on Migrations**
 
@@ -161,7 +161,7 @@ Validation errors can be accessed by `$validation->validationErrors`. This will 
 ***
 
 ## Using roles
-As you might know there is a default migration with the users table included. This table contains a column named role but by default the role logic is not enabled. To generate a role file, run the following command: ` php Framework/Commands/Roles.php`. This command will generate a Roles.json file in the root of your project. It will look like the following:
+As you might know there is a default migration with the users table included. This table contains a column named role but by default the role logic is not enabled. To generate a role file, run the following command: ` php Framework/Commands/Run.php` and choose `EnableRoles`. This command will generate a Roles.json file in the root of your project. It will look like the following:
 
 ```json
 {
