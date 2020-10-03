@@ -1,4 +1,3 @@
-# Wiki:
 * [Home](https://github.com/rubex01/framework-rubex/wiki)
 * [Quick start](https://github.com/rubex01/framework-rubex/wiki/Quick-start)
 * [Routing](https://github.com/rubex01/framework-rubex/wiki/Routing)
