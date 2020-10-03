@@ -1,5 +1,3 @@
-# Routing
-
 ## Basics
 
 ### Basic route:
