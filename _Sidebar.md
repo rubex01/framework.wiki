@@ -11,3 +11,7 @@
   * [Creating middleware](https://github.com/rubex01/framework-rubex/wiki/Middleware#creating-a-middleware)
   * [Declaring middleware](https://github.com/rubex01/framework-rubex/wiki/Middleware#declaring-the-middleware)
   * [Adding it to a route](https://github.com/rubex01/framework-rubex/wiki/Middleware#adding-the-middleware-to-a-route)
+* [CSRF Protection](https://github.com/rubex01/framework-rubex/wiki/CSRF-Protection)
+  * [Post, put and delete requests](https://github.com/rubex01/framework-rubex/wiki/CSRF-Protection#post-put-and-delete-requests)
+  * [Javascript requests](https://github.com/rubex01/framework-rubex/wiki/CSRF-Protection#javascript-requests)
+  * [Disabling CSRF Protection](https://github.com/rubex01/framework-rubex/wiki/CSRF-Protection#disabling-csrf-protection)
