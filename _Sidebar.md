@@ -15,3 +15,8 @@
   * [Post, put and delete requests](https://github.com/rubex01/framework-rubex/wiki/CSRF-Protection#post-put-and-delete-requests)
   * [Javascript requests](https://github.com/rubex01/framework-rubex/wiki/CSRF-Protection#javascript-requests)
   * [Disabling CSRF Protection](https://github.com/rubex01/framework-rubex/wiki/CSRF-Protection#disabling-csrf-protection)
+* [Controllers](https://github.com/rubex01/framework-rubex/wiki/Controllers)
+  * [Creating a controller](https://github.com/rubex01/framework-rubex/wiki/Controllers#creating-a-controller)
+  * [Route to controller](https://github.com/rubex01/framework-rubex/wiki/Controllers#pointing-a-route-to-a-controller-method)
+  * [Returning pages](https://github.com/rubex01/framework-rubex/wiki/Controllers#returning-pages-in-the-controller)
+  * [Request information](https://github.com/rubex01/framework-rubex/wiki/Controllers#getting-request-information)
