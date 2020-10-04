@@ -24,7 +24,7 @@ Route::get('/path', [App\Controllers\ExampleController::class, 'index']);
 
 When this route gets requested by a user you the method `index()` will be called in the `App/Controllers/ExampleController` Controller.
 
-**More info on controllers here: [Controllers](/)**
+**More info on controllers here: [Controllers](https://github.com/rubex01/framework-rubex/wiki/Controllers)**
 
 ### Different request methods:
 
@@ -49,7 +49,7 @@ If you really want to, you can disable CSRF protection for a route by chaining t
 Route::get('/path', [App\Controllers\ExampleController::class, 'index'])->disableCSRF();
 ```
 
-**More info on CSRF here: [CSRF](/)**
+**More info on CSRF here: [CSRF](https://github.com/rubex01/framework-rubex/wiki/CSRF-Protection)**
 
 ## Parameters
 
@@ -119,7 +119,7 @@ Route::get('/my-account', [App\Controllers\UserController::class, 'getMyAccount'
 
 The `handle()` method in the middleware needs to return a boolean. If the return value is false the `onFailure()` method your middleware class will be called, otherwise, if the return value of the `handle()` method is true the route will go through and execute whatever functionality it is bound to.
 
-**More info on Middleware here: [Middleware](/)**
+**More info on Middleware here: [Middleware](https://github.com/rubex01/framework-rubex/wiki/Middleware)**
 
 ## Route groups
 
