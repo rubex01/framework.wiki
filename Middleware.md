@@ -1,5 +1,3 @@
-## To generate a middleware use the command: php Framework/Commands/Run.php and choose Create then choose middleware.
-
 The middleware will always execute before the route functions are ran. The framework already includes a middleware that does an authentication check.
 
 ### Creating a middleware:
