@@ -52,3 +52,22 @@ This method will return the `account` page in the `Views/pages` folder and uses 
     </ul>
 </div>
 ```
+
+**More info on Pagees here: [Pages](/)**
+
+## Getting request information
+
+Sometimes you need request information, think of a post route that posts data. If this points to a `method` in your controller you will need to catch the data ofcourse. This is done with the `Request` object. Give this as the first parameter and the framework will give the variable all the request information you need. Check it out:
+
+```php
+public function registerUser(Request $request)
+{
+    $username = $request->input('username'); // just retreive one field
+    $body = $request->body; // all post data
+    $headers = $request->headers; // all request headers
+    $all = $request->all(); // all the data that is available
+    $requestMethod = $request->requestMethod() // request method
+}
+```
+
+**More info on Requests here: [Requests](/)**
