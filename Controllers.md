@@ -53,7 +53,7 @@ This method will return the `account` page in the `Views/pages` folder and uses 
 </div>
 ```
 
-**More info on Pagees here: [Pages](/)**
+**More info on Pages here: [Pages](/)**
 
 ## Getting request information
 
