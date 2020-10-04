@@ -30,7 +30,7 @@ In this case the `index()` method on the `TestController` class wich is located 
 ***
 
 ## Working with views
-Let's navigate to the `Views` folder. Here you will see 3 folders: `Components`, `Layouts` and `Pages`. For this example we will use the default layout file and create a custom page file. Go to the `Views/Pages` and create a new file called: `example.page.php`.
+Let's navigate to the `Views/Templating` folder. Here you will see 3 folders: `Components`, `Layouts` and `Pages`. For this example we will use the default layout file and create a custom page file. Go to the `Views/Templating/Pages` and create a new file called: `example.page`.
 
 Then in the Controller method or in the route function we can display our new view with the following line of code:
 ```php
@@ -41,24 +41,24 @@ return Pages::view('default', 'example', ['title' => 'This is an example page'])
 The component folder is meant for holding small HTML components that . Think of a contact form, navigation bar or a Login form. These items are standalone HTML Components that are meant to be included in pages or layouts.
 **A simple head component that holds the default assets of every page:**
 ```HTML
-<title><?php echo $data['title']; ?></title>
+<title><?php echo {{  ; ?></title>
 <link rel="stylesheet" href="/assets/css/app.css">
 ```
 
 ### The layout folder
 The layout folder is meant for holding default layouts for pages. We can use a layout for the pages that display a product of the webshop. The layout of the page will be the same in a lot of cases.
 
-**A simple page that holds some custom variables and that is used by the default layout:**
+**A simple layout that includes a `head` component with the `@include()` tag. The page content will be imported inside the `@content` tag:**
 ```PHP
 <html>
 
 <head>
-    <?php include __DIR__ . '/../Components/head.component.php'; ?>
+    {{ @include(head) }}
 </head>
 
 <body>
 
-    <?php include_once $page; ?>
+    {{ @content }}
 
 </body>
 
@@ -73,19 +73,19 @@ The pages folder is meant for holding pages. If we want to have a login page we 
 <div class="container">
     <div class="block">
         <div class="block-subtitle">
-            <h4 class="block-subtitle-text"><?php echo htmlspecialchars($data['subheader']); ?></h4>
+            <h4 class="block-subtitle-text">{{ $subheader }}</h4>
         </div>
         <div class="block-title">
-            <h1 class="block-title-text"><?php echo $data['header']; ?></h1>
+            <h1 class="block-title-text">{{ $header }}</h1>
         </div>
         <div class="block-action">
-            <a href="/test" type="button" role="button" class="block-action-button">See the documentation</a>
+            <a href="/docs" type="button" role="button" class="block-action-button">See the documentation</a>
         </div>
     </div>
 </div>
 ```
 
-**Click [here](https://framework-rubex.readthedocs.io/en/latest/) for more info on Views**
+**Click [here](https://github.com/rubex01/framework-rubex/wiki/) for more info on Views**
 
 ***
 
