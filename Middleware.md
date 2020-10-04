@@ -4,7 +4,7 @@ The middleware will always execute before the route functions are ran. The frame
 
 A middleware class should be in the `App/Middleware` directory. The middleware class will require 2 specific methods to function: the `handle()` and `onFailure()` method. The `handle()` method needs to return a boolean. The `onFailure()` method is called when the `handle()` method returns false.
 
-To generate a middleware use the command: `php Framework/Commands/Run.php` and choose `Create` then choose `middleware`.
+To generate a middleware use the command: `php Framework/Commands/Run.php` choose `Create` then choose `middleware`.
 
 Here is an example of a middleware function that checks a users age:
 
