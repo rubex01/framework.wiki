@@ -41,7 +41,7 @@ return Pages::view('default', 'example', ['title' => 'This is an example page'])
 The component folder is meant for holding small HTML components that . Think of a contact form, navigation bar or a Login form. These items are standalone HTML Components that are meant to be included in pages or layouts.
 **A simple head component that holds the default assets of every page:**
 ```HTML
-<title><?php echo {{  ; ?></title>
+<title>{{ $title }}</title>
 <link rel="stylesheet" href="/assets/css/app.css">
 ```
 
@@ -68,7 +68,7 @@ The layout folder is meant for holding default layouts for pages. We can use a l
 ### The pages folder
 The pages folder is meant for holding pages. If we want to have a login page we would create a new file in the Pages folder and add a login form component from the components folder. We can also use specified data here, if we want to display a username for example we can give it to the page with the controller.
 
-**A simple default layout that includes the page and a component for including the assets:**
+**A simple page that includes some variables by using the `{{ $var }}` tag:**
 ```PHP
 <div class="container">
     <div class="block">
