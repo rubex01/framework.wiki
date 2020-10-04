@@ -20,3 +20,8 @@
   * [Route to controller](https://github.com/rubex01/framework-rubex/wiki/Controllers#pointing-a-route-to-a-controller-method)
   * [Returning pages](https://github.com/rubex01/framework-rubex/wiki/Controllers#returning-pages-in-the-controller)
   * [Request information](https://github.com/rubex01/framework-rubex/wiki/Controllers#getting-request-information)
+* [Views](https://github.com/rubex01/framework-rubex/wiki/Views)
+  * [Components](https://github.com/rubex01/framework-rubex/wiki/Views#components)
+  * [Layouts](https://github.com/rubex01/framework-rubex/wiki/Views#layouts)
+  * [Pages](https://github.com/rubex01/framework-rubex/wiki/Views#pages)
+  * [Rendering pages](https://github.com/rubex01/framework-rubex/wiki/Views#rendering-pages-with-a-controller)
