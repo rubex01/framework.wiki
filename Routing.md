@@ -143,7 +143,7 @@ In this case every route in the group has the prefix `/account` in front of the 
 
 ## Roles
 
-The framework supports roles but they are not enabled by default. To begin using roles you need to run this command: `php Framework/Commands/Roles.php`. This command will generate a Roles.json file in the root of your project. It will look like the following: 
+The framework supports roles but they are not enabled by default. To begin using roles you need to run this command: `php Framework/Commands/Run.php` and choose `EnableRoles`. This command will generate a Roles.json file in the root of your project. It will look like the following: 
 
 ```json
 {
