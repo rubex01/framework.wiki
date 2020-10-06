@@ -25,3 +25,9 @@
   * [Layouts](https://github.com/rubex01/framework-rubex/wiki/Views#layouts)
   * [Pages](https://github.com/rubex01/framework-rubex/wiki/Views#pages)
   * [Rendering pages](https://github.com/rubex01/framework-rubex/wiki/Views#rendering-pages-with-a-controller)
+* [Databases & Migrations](https://github.com/rubex01/framework-rubex/wiki/Databases-&-migrations)
+  * [Multiple databases](https://github.com/rubex01/framework-rubex/wiki/Databases-&-migrations#multiple-databases)
+  * [Creating migrations](https://github.com/rubex01/framework-rubex/wiki/Databases-&-migrations#creating-migrations)
+  * [Running migrations](https://github.com/rubex01/framework-rubex/wiki/Databases-&-migrations#running-migrations)
+
+
