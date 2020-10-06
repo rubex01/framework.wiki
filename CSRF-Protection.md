@@ -11,6 +11,8 @@ Whenever you have a form in your view that posts data you will need to add a hid
 </form>
 ```
 
+**It is recommended to create a component for this so you can just put  a `{{ @include(CSRF) }}` tag where needed. Read more about it [here](https://github.com/rubex01/framework-rubex/wiki/Views)**
+
 ## Javascript requests
 
 When doing javascript requests, the csrf token is also needed. You just include it the same way as with the form. The name of the form data or json object will need to be CSRFtoken and it will need to include the same token as in the cookie.
