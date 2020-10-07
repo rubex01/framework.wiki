@@ -31,5 +31,7 @@
   * [Multiple databases](https://github.com/rubex01/framework-rubex/wiki/Databases-&-migrations#multiple-databases)
   * [Creating migrations](https://github.com/rubex01/framework-rubex/wiki/Databases-&-migrations#creating-migrations)
   * [Running migrations](https://github.com/rubex01/framework-rubex/wiki/Databases-&-migrations#running-migrations)
-
-
+* [Validation](https://github.com/rubex01/framework/wiki/Validation)
+  * [Validating data](https://github.com/rubex01/framework/wiki/Validation#validating-data)
+  * [Validation errors](https://github.com/rubex01/framework/wiki/Validation#validation-errors)
+  * [All methods](https://github.com/rubex01/framework/wiki/Validation#all-validation-methods)
