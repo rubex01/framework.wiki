@@ -104,8 +104,27 @@ public function index()
 }
 ```
 
-**More info on the Page class here: [Pages](/)**
+## The pages class
 
+The pages class in the framework holds the functionality for returning pages, passing data caching etc. Let's see some of the functionality:
+
+**The parameters of `Pages::view()`**
+
+_layout_
+
+This contains the layout that will be used to insert the page into. It can be found in the `Views/Templating/Layouts` folder. The `.layout` extension is not needed in the parameter. If your layout is in a sub folder you will need to fill the parameter like this: `folder/default`
+
+_page_
+
+This contains the page that will be inserted into the layout. It can be found in the `Views/Templating/Pages` folder. The `.page` extension is not needed in the parameter. If your page is in a sub folder you will need to fill the parameter like this: `folder/home`
+
+_dataToPassOn_
+
+This contains an array that contains data that will be send to the templating. These variables will be accessible in the Page, Layout and all the components that are loaded. 
+
+_cacheEnabled_
+
+This is disabled by default and most likely also disabled in the .env file. It is only meant to be used in production on pages that are completely static like the contact page for example. If enabled, the first time the page is loaded the rendered HTML will be saved and served on future requests to prevent unneaded processing power. By default the cached files last 1 day.
 
 
 
