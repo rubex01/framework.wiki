@@ -1,6 +1,6 @@
 Views are devided into 3 sections and can be found in the `Views` at the root of the project. Components, layouts and pages. They are compiled on every web page load when in development mode, this can be disabled in the .env file. Compiling is disabled in the production environment.
 
-The `Views/Rendered` folder contains all the compiled files.
+The `Storage/App/CompiledTemplates` folder contains all the compiled files.
 
 ## Components
 
