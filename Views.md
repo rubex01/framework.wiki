@@ -33,7 +33,9 @@ We can also use parameters in components. We need to declare which parameters we
 {{ @parameters(componentname: $parameter1, $parameter2, $parameter3) }}
 ```
 
-Then we can use these variables in the components. On the page or layout where we use a component we need to add the parameters in the ```@include()``` function. Check this out: ```{{ @include(componentname($parametervar1, $parametervar2, $parametervar3)) }}```. 
+Then we can use these variables in the components. On the page or layout where we use a component we need to add the parameters in the ```@include()``` function. Check this out: 
+
+```{{ @include(componentname($parametervar1, $parametervar2, $parametervar3)) }}```. 
 
 It is nice to use these parameters for components that are used all over the place with different text or contents. Think of a title component or a default table.
 
