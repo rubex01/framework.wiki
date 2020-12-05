@@ -23,14 +23,14 @@ Routes may also call a method inside a class. Here is an example:
 ```php
 Route::get('/home', [App\Controllers\TestController::class, 'index']);
 ```
-In this case the `index()` method on the `TestController` class wich is located in `App/Controllers` will be called. Check out the [Documentation](https://framework-rubex.readthedocs.io/en/latest/) for more information on Controllers.
+In this case the `index()` method on the `TestController` class wich is located in `App/Controllers` will be called. Check out the [Documentation](https://github.com/rubex01/framework/wiki/Controllers) for more information on Controllers.
 
-**Click [here](https://framework-rubex.readthedocs.io/en/latest/) for more info on Routes**
+**Click [here](https://github.com/rubex01/framework/wiki/Routing) for more info on Routes**
 
 ***
 
 ## Working with views
-Let's navigate to the `Views/Templating` folder. Here you will see 3 folders: `Components`, `Layouts` and `Pages`. For this example we will use the default layout file and create a custom page file. Go to the `Views/Templating/Pages` and create a new file called: `example.page`.
+Let's navigate to the `Views` folder. Here you will see 3 folders: `Components`, `Layouts` and `Pages`. For this example we will use the default layout file and create a custom page file. Go to the `Views/Pages` and create a new file called: `example.page`.
 
 Then in the Controller method or in the route function we can display our new view with the following line of code:
 ```php
@@ -85,7 +85,7 @@ The pages folder is meant for holding pages. If we want to have a login page we 
 </div>
 ```
 
-**Click [here](https://github.com/rubex01/framework-rubex/wiki/) for more info on Views**
+**Click [here](https://github.com/rubex01/framework/wiki/Views) for more info on Views**
 
 ***
 
@@ -101,7 +101,7 @@ After opening your newly created migration you can add an SQL script that will c
 ## Running migrations
 To run migrations we will need to run the following command: `php Framework/Commands/Run.php` and choose `RunMigrations`. It will ask you to fill in a method: up or down. Up will execute the SQL commands in the "up" method of the migration and "down" the down method. 
 
-**Click [here](https://framework-rubex.readthedocs.io/en/latest/) for more info on Migrations**
+**Click [here](https://github.com/rubex01/framework/wiki/Databases-&-migrations) for more info on Migrations**
 
 ***
 
@@ -120,7 +120,7 @@ Auth::logoutOtherDevices(string $password) // Will logout all other sessions exc
 
 The register functionality is not included by default and you will need to create this yourself. The framework expects the passwords to be saved in BCRYPT so keep that in mind.
 
-**Click [here](https://framework-rubex.readthedocs.io/en/latest/) for more info on Authentication**
+**Click [here](https://github.com/rubex01/framework/wiki) for more info on Authentication**
 
 ***
 
@@ -156,7 +156,7 @@ if (count($validation->validationErrors) > 0) {
 
 Validation errors can be accessed by `$validation->validationErrors`. This will return an array with all the details about the errors. 
 
-**Click [here](https://framework-rubex.readthedocs.io/en/latest/) for more info on Validation**
+**Click [here](https://github.com/rubex01/framework/wiki/Validation) for more info on Validation**
 
 ***
 
@@ -193,7 +193,7 @@ Now only people with the roles displayed in the array under the action `ADMIN_PA
 
 Note that this is only supposed to be used for simple role checking. More complex checking might still require middleware.
 
-**Click [here](https://framework-rubex.readthedocs.io/en/latest/) for more info on Roles**
+**Click [here](https://github.com/rubex01/framework/wiki/Routing#roles) for more info on Roles**
 
 ***
 
@@ -213,6 +213,6 @@ This will return an array with information about the file you just uploaded to t
 $delete = Storage::delete(__DIR__.'/Storage/App/image.png');
 ```
 
-**Click [here](https://framework-rubex.readthedocs.io/en/latest/) for more info on Storage**
+**Click [here](https://github.com/rubex01/framework/wiki/Storage) for more info on Storage**
 
 ***
